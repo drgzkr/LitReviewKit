@@ -1,0 +1,21 @@
+# Secrets — never commit real credentials
+.env
+agents/*/.env
+tools/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Fetched PDFs / extraction scratch
+/tmp/zotero_pdf_*.pdf
+*.pdf
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
